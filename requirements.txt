@@ -1,0 +1,7 @@
+PyQt5==5.15.9
+python-escpos==3.0a9
+pyusb==1.2.1
+pyserial==3.5
+requests==2.31.0
+cryptography==41.0.7
+APScheduler==3.10.4

@@ -1,0 +1,48 @@
+{
+  "shop_name": "王火火·地摊烤肉",
+  "table_count": 27,
+  "currency_symbol": "¥",
+  "auto_add": {
+    "enable_for_qr_order": true,
+    "side_dish_per_person": ["小料", "餐具"],
+    "fixed_per_table": [{"name": "生菜畅吃", "qty": 1}]
+  },
+  "printers": {
+    "front": {
+      "type": "usb",
+      "vendor_id": "0x0483",
+      "product_id": "0x5743",
+      "host": "",
+      "port": 9100,
+      "kick_drawer": true
+    },
+    "kitchen": {
+      "type": "usb",
+      "vendor_id": "0x0483",
+      "product_id": "0x5743",
+      "host": "",
+      "port": 9100,
+      "kick_drawer": false
+    }
+  },
+  "kitchen_categories": ["主食", "小龙虾"],
+  "backup": {
+    "smtp_host": "",
+    "smtp_port": 465,
+    "smtp_user": "",
+    "smtp_password": "",
+    "to_email": "",
+    "auto_daily_at": "03:30"
+  },
+  "webhook": {
+    "type": "feishu",
+    "url": "",
+    "daily_summary_at": "23:55"
+  },
+  "cloud": {
+    "enabled": false,
+    "ws_url": "",
+    "api_key": ""
+  },
+  "first_run": true
+}
